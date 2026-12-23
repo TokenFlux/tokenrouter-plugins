@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "name": "TokenRouter Official",
-  "generatedAt": "2026-12-23T10:03:59.857059311Z",
+  "generatedAt": "2026-12-23T17:20:16.597272472Z",
   "plugins": [
     {
       "id": "tokenflux.checkin",
